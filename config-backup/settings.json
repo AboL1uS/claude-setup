@@ -24,14 +24,22 @@
         "source": "github",
         "repo": "pbakaus/impeccable"
       }
+    },
+    "claude-plugins-official": {
+      "source": {
+        "source": "github",
+        "repo": "anthropics/claude-plugins-official"
+      }
     }
   },
   "effortLevel": "medium",
   "modelSettings": {
     "claude-opus-5-5": {
       "effortLevel": "medium"
+    },
+    "claude-opus-5-6": {
+      "autoCompactWindow": 1000000
     }
   },
-  "autoUpdatesChannel": "latest",
-  "theme": "dark"
+  "autoUpdatesChannel": "latest"
 }
