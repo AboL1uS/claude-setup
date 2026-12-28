@@ -7,7 +7,7 @@
 Живые файлы (действуют на все чаты):
 - `~/.claude/settings.json` — режим плана по умолчанию, модель (opus, effort medium), включённые/выключенные плагины.
 - `~/.claude/CLAUDE.md` — глобальные правила: оркестрация агентов, раздел «Рекомендуемая настройка» в планах, каталог выключенного.
-- `~/.claude/agents/` — сабагенты `implementer` (Sonnet), `quick-helper` (Haiku), `build-fixer` (Sonnet).
+- `~/.claude/agents/` — сабагенты `implementer` (Sonnet), `quick-helper` (Haiku), `build-fixer` (Sonnet), `analyst` (Opus), `reviewer` (Sonnet).
 - `~/.claude/skill-library/` — скиллы «на полке», не грузятся (Taste Skill).
 
 В этой папке:
